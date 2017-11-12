@@ -1,0 +1,1 @@
+My ASP.NET Core Identity Server © 2017 Baskoro.Org
